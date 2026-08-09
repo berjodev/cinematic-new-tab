@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>New Tab</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- BACKGROUND VIDEO -->
+
+    <video id="backgroundVideo" autoplay muted loop playsinline>
+      <source src="video/background.mp4" type="video/mp4" />
+    </video>
+
+    <!-- CINEMATIC OVERLAY -->
+
+    <div class="video-overlay"></div>
+
+    <div class="vignette"></div>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="container">
+      <!-- TOP -->
+
+      <header class="top">
+        <div class="weather">
+          <span id="weatherIcon">☀</span>
+
+          <div>
+            <div id="temperature">--°</div>
+            <div id="location">Loading...</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- CENTER -->
+
+      <section class="center">
+        <div class="date" id="date">Loading...</div>
+
+        <div class="clock" id="clock">12:00</div>
+
+        <!-- SEARCH -->
+
+        <form class="search" id="searchForm">
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search the web"
+            autocomplete="off"
+            spellcheck="false"
+          />
+
+          <button type="submit">→</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="newtab.js"></script>
+  </body>
+</html>
